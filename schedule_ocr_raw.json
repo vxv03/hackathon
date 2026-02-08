@@ -1,0 +1,1022 @@
+{
+  "img0": {
+    "url": "https://cdn.prod.website-files.com/67456b422d0e4219d58ef713/68eab58cbfce6d60eb55d641_ACL25-Schedule-W2-Sat_-Edit10.11a.png",
+    "events_guess": [
+      {
+        "artist": "SABRINA",
+        "start": "8:35",
+        "end": "9:35"
+      },
+      {
+        "artist": "SILENT DISCO",
+        "start": "8:00",
+        "end": "10:00"
+      },
+      {
+        "artist": "THE STROKES",
+        "start": "8:15",
+        "end": "9:15"
+      },
+      {
+        "artist": "DJO",
+        "start": "7:30",
+        "end": "8:30"
+      },
+      {
+        "artist": "JAPANESE",
+        "start": "7:30",
+        "end": "8:30"
+      },
+      {
+        "artist": "ZEDS \u201c\u00a9? DEAD",
+        "start": "7:15",
+        "end": "8:15"
+      },
+      {
+        "artist": "DOECHII",
+        "start": "6:30",
+        "end": "7:25"
+      },
+      {
+        "artist": "LP GIOBBI",
+        "start": "6:30",
+        "end": "7:30"
+      },
+      {
+        "artist": "LOS TACOS",
+        "start": "6:30",
+        "end": "7:00"
+      },
+      {
+        "artist": "PIERCE THE VEIL",
+        "start": "6:15",
+        "end": "7:15"
+      },
+      {
+        "artist": "MAGDALENA",
+        "start": "5:30",
+        "end": "6:30"
+      },
+      {
+        "artist": "FUJII KAZE",
+        "start": "5:30",
+        "end": "6:30"
+      },
+      {
+        "artist": "SOUTHALL",
+        "start": "5:15",
+        "end": "6:15"
+      },
+      {
+        "artist": "LATIN MAFIA",
+        "start": "5:15",
+        "end": "6:15"
+      },
+      {
+        "artist": "MARINA",
+        "start": "4:30",
+        "end": "5:30"
+      },
+      {
+        "artist": "LA LOM",
+        "start": "4:30",
+        "end": "5:30"
+      },
+      {
+        "artist": "JAPANESE BREAKFAST",
+        "start": "4:30",
+        "end": "5:00"
+      },
+      {
+        "artist": "CAR SEAT HEADREST",
+        "start": "4:15",
+        "end": "5:15"
+      },
+      {
+        "artist": "JOEY VALENCE",
+        "start": "3:30",
+        "end": "4:30"
+      },
+      {
+        "artist": "SPACEY JANE",
+        "start": "3:30",
+        "end": "4:30"
+      },
+      {
+        "artist": "DIZZY FAE",
+        "start": "3:15",
+        "end": "4:15"
+      },
+      {
+        "artist": "OCEAN ALLEY",
+        "start": "3:15",
+        "end": "4:15"
+      },
+      {
+        "artist": "ODEAL",
+        "start": "2:45",
+        "end": "3:30"
+      },
+      {
+        "artist": "OLIVIA DEAN",
+        "start": "2:30",
+        "end": "3:30"
+      },
+      {
+        "artist": "STRETCH BEFORE",
+        "start": "2:30",
+        "end": "3:00"
+      },
+      {
+        "artist": "LEISURE",
+        "start": "2:15",
+        "end": "3:15"
+      },
+      {
+        "artist": "ALEMEDA",
+        "start": "1:45",
+        "end": "2:30"
+      },
+      {
+        "artist": "TOPS",
+        "start": "1:45",
+        "end": "2:30"
+      },
+      {
+        "artist": "YOKE LORE",
+        "start": "1:30",
+        "end": "2:15"
+      },
+      {
+        "artist": "SOUTH ARCADE",
+        "start": "1:30",
+        "end": "2:15"
+      },
+      {
+        "artist": "TED HAMMIG &",
+        "start": "1:00",
+        "end": "1:45"
+      },
+      {
+        "artist": "SYDNEY ROSE",
+        "start": "1:00",
+        "end": "1:45"
+      },
+      {
+        "artist": "SHALLOWATER",
+        "start": "12:45",
+        "end": "1:30"
+      },
+      {
+        "artist": "ERIC SLICK",
+        "start": "12:15",
+        "end": "12:45"
+      }
+    ]
+  },
+  "img1": {
+    "url": "https://cdn.prod.website-files.com/67456b422d0e4219d58ef713/68e2bfc12a90de8c2047beff_ACL25-Schedule-W1-Sun_edit.10.5.png",
+    "events_guess": [
+      {
+        "artist": "THE KILLERS",
+        "start": "8:30",
+        "end": "10:00"
+      },
+      {
+        "artist": "SILENT DISCO",
+        "start": "8:00",
+        "end": "10:00"
+      },
+      {
+        "artist": "JOHN SUMMIT",
+        "start": "8:15",
+        "end": "9:15"
+      },
+      {
+        "artist": "MK.GEE",
+        "start": "7:30",
+        "end": "8:30"
+      },
+      {
+        "artist": "POLO & PAN",
+        "start": "7:15",
+        "end": "8:15"
+      },
+      {
+        "artist": "A CONVERSATION",
+        "start": "6:45",
+        "end": "7:15"
+      },
+      {
+        "artist": "FEID",
+        "start": "6:15",
+        "end": "7:15"
+      },
+      {
+        "artist": "PASSION",
+        "start": "6:30",
+        "end": "7:30"
+      },
+      {
+        "artist": "ty T-PAIN",
+        "start": "6:30",
+        "end": "7:30"
+      },
+      {
+        "artist": "GIG1 \u00b0 PEREZ",
+        "start": "5:30",
+        "end": "6:30"
+      },
+      {
+        "artist": "ZINADELPHIA",
+        "start": "5:15",
+        "end": "6:15"
+      },
+      {
+        "artist": "WILD \u201d RIVERS",
+        "start": "5:30",
+        "end": "6:30"
+      },
+      {
+        "artist": "Disco\u201d LINES",
+        "start": "5:15",
+        "end": "6:15"
+      },
+      {
+        "artist": "MIDNIGHT GENERATION",
+        "start": "4:30",
+        "end": "5:30"
+      },
+      {
+        "artist": "WET LEG",
+        "start": "4:30",
+        "end": "5:30"
+      },
+      {
+        "artist": "LP GIOBBI",
+        "start": "4:30",
+        "end": "5:00"
+      },
+      {
+        "artist": "RAINBOW",
+        "start": "4:15",
+        "end": "5:15"
+      },
+      {
+        "artist": "LUCIUS",
+        "start": "3:30",
+        "end": "4:30"
+      },
+      {
+        "artist": "ROYAL &",
+        "start": "3:30",
+        "end": "4:30"
+      },
+      {
+        "artist": "CHUWI",
+        "start": "3:15",
+        "end": "4:15"
+      },
+      {
+        "artist": "THE DARE",
+        "start": "3:15",
+        "end": "4:15"
+      },
+      {
+        "artist": "BEBE",
+        "start": "2:45",
+        "end": "3:30"
+      },
+      {
+        "artist": "HAUTE & FREDDY",
+        "start": "2:30",
+        "end": "3:30"
+      },
+      {
+        "artist": "3RD & LONGHORN",
+        "start": "2:30",
+        "end": "3:00"
+      },
+      {
+        "artist": "ANDERSON EAST",
+        "start": "2:15",
+        "end": "3:15"
+      },
+      {
+        "artist": "FLOWEROVLOVE",
+        "start": "1:45",
+        "end": "2:30"
+      },
+      {
+        "artist": "GETO GALA",
+        "start": "1:45",
+        "end": "2:30"
+      },
+      {
+        "artist": "CHEZILE",
+        "start": "1:30",
+        "end": "2:15"
+      },
+      {
+        "artist": "DISCIPLES OF CHRIST",
+        "start": "1:30",
+        "end": "2:15"
+      },
+      {
+        "artist": "TYLER BALLGAME",
+        "start": "1:30",
+        "end": "2:15"
+      },
+      {
+        "artist": "HEY, NOTHING",
+        "start": "1:00",
+        "end": "1:45"
+      },
+      {
+        "artist": "LAMONT LANDERS",
+        "start": "12:45",
+        "end": "1:30"
+      },
+      {
+        "artist": "AARON PAGE",
+        "start": "12:15",
+        "end": "12:45"
+      }
+    ]
+  },
+  "img2": {
+    "url": "https://cdn.prod.website-files.com/67456b422d0e4219d58ef713/68decc97481da2eed6a4f073_ACL25-Schedule-W1-Fri_edit.10.2.png",
+    "events_guess": [
+      {
+        "artist": "LUKE COMBS",
+        "start": "8:30",
+        "end": "10:00"
+      },
+      {
+        "artist": "HOZIER",
+        "start": "8:15",
+        "end": "9:35"
+      },
+      {
+        "artist": "SILENT DISCO",
+        "start": "8:00",
+        "end": "10:00"
+      },
+      {
+        "artist": "DR. DOG",
+        "start": "7:30",
+        "end": "8:30"
+      },
+      {
+        "artist": "MAREN MORRIS",
+        "start": "7:30",
+        "end": "8:30"
+      },
+      {
+        "artist": "CONFIDENCE MAN",
+        "start": "6:30",
+        "end": "7:30"
+      },
+      {
+        "artist": "CAGE THE ELEPHANT",
+        "start": "6:30",
+        "end": "7:30"
+      },
+      {
+        "artist": "LIFE OF A SHOWGIRL",
+        "start": "6:30",
+        "end": "7:00"
+      },
+      {
+        "artist": "ROLE MODEL",
+        "start": "6:00",
+        "end": "7:00"
+      },
+      {
+        "artist": "MJ LENDERMAN",
+        "start": "5:30",
+        "end": "6:30"
+      },
+      {
+        "artist": "BRISCOE",
+        "start": "5:30",
+        "end": "6:30"
+      },
+      {
+        "artist": "MOODY JOODY",
+        "start": "5:00",
+        "end": "6:00"
+      },
+      {
+        "artist": "VINCENT LIMA",
+        "start": "4:30",
+        "end": "5:30"
+      },
+      {
+        "artist": "DYLAN GOSSETT",
+        "start": "4:30",
+        "end": "5:30"
+      },
+      {
+        "artist": "COWBOY CAN CAN",
+        "start": "4:30",
+        "end": "5:00"
+      },
+      {
+        "artist": "KING PRINCESS",
+        "start": "4:00",
+        "end": "5:00"
+      },
+      {
+        "artist": "WILLOW AVALON",
+        "start": "3:30",
+        "end": "4:30"
+      },
+      {
+        "artist": "PANDA BEAR",
+        "start": "3:30",
+        "end": "4:30"
+      },
+      {
+        "artist": "NICKY YOURE",
+        "start": "3:00",
+        "end": "3:45"
+      },
+      {
+        "artist": "JENSEN MCRAE",
+        "start": "3:00",
+        "end": "4:00"
+      },
+      {
+        "artist": "TANNER USREY",
+        "start": "2:45",
+        "end": "3:15"
+      },
+      {
+        "artist": "AMBLE",
+        "start": "2:45",
+        "end": "3:15"
+      },
+      {
+        "artist": "FALL IN LOVE",
+        "start": "2:45",
+        "end": "3:15"
+      },
+      {
+        "artist": "GooD NEIGHBOURS",
+        "start": "2:00",
+        "end": "3:00"
+      },
+      {
+        "artist": "HONESTAV",
+        "start": "2:00",
+        "end": "3:00"
+      },
+      {
+        "artist": "CHANCE EMERSON",
+        "start": "2:00",
+        "end": "3:00"
+      },
+      {
+        "artist": "LVVRS",
+        "start": "1:30",
+        "end": "2:15"
+      },
+      {
+        "artist": "SPILL TAB",
+        "start": "1:30",
+        "end": "2:15"
+      },
+      {
+        "artist": "TIERA KENNEDY",
+        "start": "1:15",
+        "end": "2:00"
+      },
+      {
+        "artist": "THE ANIMEROS",
+        "start": "1:15",
+        "end": "2:00"
+      },
+      {
+        "artist": "ASLEEP AT THE WHEEL",
+        "start": "1:15",
+        "end": "2:00"
+      }
+    ]
+  },
+  "img3": {
+    "url": "https://cdn.prod.website-files.com/67456b422d0e4219d58ef713/68e7ce03d7268ca08b3fe232_ACL25-Schedule-W2-Fri-10.08.png",
+    "events_guess": [
+      {
+        "artist": "LUKE COMBS",
+        "start": "8:30",
+        "end": "10:00"
+      },
+      {
+        "artist": "HOZIER 8:15",
+        "start": "8:15",
+        "end": "9:35"
+      },
+      {
+        "artist": "SILENT DISCO",
+        "start": "8:00",
+        "end": "10:00"
+      },
+      {
+        "artist": "DR. DOG",
+        "start": "7:30",
+        "end": "8:30"
+      },
+      {
+        "artist": "RILO KILEY",
+        "start": "7:30",
+        "end": "8:30"
+      },
+      {
+        "artist": "EMPIRE OF",
+        "start": "7:00",
+        "end": "8:15"
+      },
+      {
+        "artist": "CONFIDENCE",
+        "start": "6:30",
+        "end": "7:30"
+      },
+      {
+        "artist": "CAGE THE ELEPHANT",
+        "start": "6:30",
+        "end": "7:30"
+      },
+      {
+        "artist": "MATTHEW MCCONAUGHEY",
+        "start": "6:30",
+        "end": "7:00"
+      },
+      {
+        "artist": "ROLE MODEL",
+        "start": "6:00",
+        "end": "7:00"
+      },
+      {
+        "artist": "MJ",
+        "start": "5:30",
+        "end": "6:30"
+      },
+      {
+        "artist": "SAM BARBER",
+        "start": "5:30",
+        "end": "6:30"
+      },
+      {
+        "artist": "SKRILLA",
+        "start": "5:00",
+        "end": "6:00"
+      },
+      {
+        "artist": "FINNEAS & ASHE PRESENT",
+        "start": "5:00",
+        "end": "6:00"
+      },
+      {
+        "artist": "DYLAN GOSSETT",
+        "start": "4:30",
+        "end": "5:30"
+      },
+      {
+        "artist": "VINCENT LIMA",
+        "start": "4:30",
+        "end": "5:30"
+      },
+      {
+        "artist": "COWBOY CAN CAN",
+        "start": "4:30",
+        "end": "5:00"
+      },
+      {
+        "artist": "KING PRINCESS",
+        "start": "4:00",
+        "end": "5:00"
+      },
+      {
+        "artist": "BILMURI",
+        "start": "3:30",
+        "end": "4:30"
+      },
+      {
+        "artist": "PANDA BEAR",
+        "start": "3:30",
+        "end": "4:30"
+      },
+      {
+        "artist": "JENSEN MCRAE",
+        "start": "3:00",
+        "end": "4:00"
+      },
+      {
+        "artist": "MAGGIE ANTONE",
+        "start": "3:00",
+        "end": "3:45"
+      },
+      {
+        "artist": "AMBLE",
+        "start": "2:45",
+        "end": "3:30"
+      },
+      {
+        "artist": "TANNER USREY",
+        "start": "2:45",
+        "end": "3:30"
+      },
+      {
+        "artist": "GOOD",
+        "start": "2:15",
+        "end": "3:00"
+      },
+      {
+        "artist": "CROWE BOYS",
+        "start": "2:00",
+        "end": "2:45"
+      },
+      {
+        "artist": "GIRL TONES",
+        "start": "2:00",
+        "end": "2:45"
+      },
+      {
+        "artist": "JUDY BLANK",
+        "start": "1:30",
+        "end": "2:15"
+      },
+      {
+        "artist": "SPILL TAB",
+        "start": "1:30",
+        "end": "2:15"
+      },
+      {
+        "artist": "FARMER'S WIFE",
+        "start": "1:15",
+        "end": "2:00"
+      },
+      {
+        "artist": "JOHNNY STIMSON",
+        "start": "1:15",
+        "end": "2:00"
+      },
+      {
+        "artist": "AIDAN BISSETT",
+        "start": "12:45",
+        "end": "1:30"
+      }
+    ]
+  },
+  "img4": {
+    "url": "https://cdn.prod.website-files.com/67456b422d0e4219d58ef713/68decca10250c33b0e8b576a_ACL25-Schedule-W1-Sat_edit.10.2.png",
+    "events_guess": [
+      {
+        "artist": "SABRINA",
+        "start": "8:35",
+        "end": "10:00"
+      },
+      {
+        "artist": "SILENT DISCO",
+        "start": "8:00",
+        "end": "10:00"
+      },
+      {
+        "artist": "THE STROKES",
+        "start": "8:15",
+        "end": "10:00"
+      },
+      {
+        "artist": "DJO",
+        "start": "7:00",
+        "end": "8:30"
+      },
+      {
+        "artist": "JAPANESE\u00bb",
+        "start": "6:00",
+        "end": "7:30"
+      },
+      {
+        "artist": "SAMMY VIRJI",
+        "start": "7:15",
+        "end": "8:30"
+      },
+      {
+        "artist": "DOECHII",
+        "start": "6:30",
+        "end": "7:25"
+      },
+      {
+        "artist": "LP GIOBBI",
+        "start": "6:30",
+        "end": "7:30"
+      },
+      {
+        "artist": "CIRQUE DU SLAY:",
+        "start": "6:30",
+        "end": "7:00"
+      },
+      {
+        "artist": "THE BACKSEAT LOVERS",
+        "start": "6:15",
+        "end": "7:15"
+      },
+      {
+        "artist": "RIIZE",
+        "start": "5:30",
+        "end": "6:30"
+      },
+      {
+        "artist": "MAGDALENA BAY",
+        "start": "5:30",
+        "end": "6:30"
+      },
+      {
+        "artist": "GOLDFORD",
+        "start": "5:15",
+        "end": "6:15"
+      },
+      {
+        "artist": "LATIN MAFIA",
+        "start": "5:15",
+        "end": "6:15"
+      },
+      {
+        "artist": "LA LOM",
+        "start": "4:30",
+        "end": "5:30"
+      },
+      {
+        "artist": "EXTRAGRAMS PRESENTS",
+        "start": "4:30",
+        "end": "5:00"
+      },
+      {
+        "artist": "MARINA",
+        "start": "4:30",
+        "end": "5:30"
+      },
+      {
+        "artist": "MODEST MOUSE",
+        "start": "4:15",
+        "end": "5:15"
+      },
+      {
+        "artist": "JOEY VALENCE",
+        "start": "3:30",
+        "end": "4:30"
+      },
+      {
+        "artist": "YOKE LORE",
+        "start": "3:30",
+        "end": "4:30"
+      },
+      {
+        "artist": "CLOVER COUNTY",
+        "start": "3:15",
+        "end": "4:15"
+      },
+      {
+        "artist": "OCEAN \u201d ALLEY",
+        "start": "3:15",
+        "end": "4:15"
+      },
+      {
+        "artist": "NEXT OF KIN",
+        "start": "2:30",
+        "end": "3:00"
+      },
+      {
+        "artist": "ANTON1 POROWSKI",
+        "start": "2:30",
+        "end": "3:00"
+      },
+      {
+        "artist": "OLIVIA\u201d DEAN",
+        "start": "2:30",
+        "end": "3:00"
+      },
+      {
+        "artist": "SPACEY JANE",
+        "start": "2:15",
+        "end": "3:00"
+      },
+      {
+        "artist": "ALEMEDA",
+        "start": "1:45",
+        "end": "2:15"
+      },
+      {
+        "artist": "THE HEAVY",
+        "start": "1:45",
+        "end": "2:15"
+      },
+      {
+        "artist": "INOHA",
+        "start": "1:30",
+        "end": "2:15"
+      },
+      {
+        "artist": "MALLRAT",
+        "start": "1:30",
+        "end": "2:15"
+      },
+      {
+        "artist": "ANIMAL ARCADE",
+        "start": "1:00",
+        "end": "2:00"
+      },
+      {
+        "artist": "SYDNEY ROSE",
+        "start": "1:00",
+        "end": "2:00"
+      },
+      {
+        "artist": "HOTLINE TNT",
+        "start": "12:45",
+        "end": "1:30"
+      },
+      {
+        "artist": "S.L. HOUSER",
+        "start": "12:15",
+        "end": "1:00"
+      }
+    ]
+  },
+  "img5": {
+    "url": "https://cdn.prod.website-files.com/67456b422d0e4219d58ef713/68eb12c7e440b8cbb8b9b3da_ACL25-Schedule-W2-Sun_-Edit10.11%20(2).png",
+    "events_guess": [
+      {
+        "artist": "THE KILLERS",
+        "start": "8:30",
+        "end": "10:00"
+      },
+      {
+        "artist": "SILENT DISCO",
+        "start": "8:00",
+        "end": "10:00"
+      },
+      {
+        "artist": "JOHN SUMMIT",
+        "start": "8:15",
+        "end": "10:00"
+      },
+      {
+        "artist": "MK.GEE",
+        "start": "7:30",
+        "end": "8:30"
+      },
+      {
+        "artist": "GREGORY \u201d",
+        "start": "7:30",
+        "end": "8:30"
+      },
+      {
+        "artist": "POLO & PAN",
+        "start": "7:15",
+        "end": "8:15"
+      },
+      {
+        "artist": "DJ CASSANDRA",
+        "start": "6:45",
+        "end": "7:15"
+      },
+      {
+        "artist": "PASSION PIT",
+        "start": "6:30",
+        "end": "7:30"
+      },
+      {
+        "artist": "T-PAIN",
+        "start": "6:30",
+        "end": "7:30"
+      },
+      {
+        "artist": "FEID",
+        "start": "6:15",
+        "end": "7:15"
+      },
+      {
+        "artist": "GIGI PEREZ",
+        "start": "5:30",
+        "end": "6:30"
+      },
+      {
+        "artist": "CA7RIEL & PACO",
+        "start": "5:30",
+        "end": "6:30"
+      },
+      {
+        "artist": "THE BENDS",
+        "start": "5:15",
+        "end": "6:15"
+      },
+      {
+        "artist": "DISCO LINES",
+        "start": "5:15",
+        "end": "6:15"
+      },
+      {
+        "artist": "WET LEG",
+        "start": "4:30",
+        "end": "5:30"
+      },
+      {
+        "artist": "MIDNIGHT",
+        "start": "4:30",
+        "end": "5:30"
+      },
+      {
+        "artist": "MIXED-TAPE:",
+        "start": "4:30",
+        "end": "5:00"
+      },
+      {
+        "artist": "RAINBOW KITTEN",
+        "start": "4:15",
+        "end": "5:15"
+      },
+      {
+        "artist": "LUCIUS",
+        "start": "3:30",
+        "end": "4:30"
+      },
+      {
+        "artist": "ROYAL &",
+        "start": "3:30",
+        "end": "4:30"
+      },
+      {
+        "artist": "SUPERTASTE",
+        "start": "3:15",
+        "end": "4:15"
+      },
+      {
+        "artist": "THE DARE",
+        "start": "3:15",
+        "end": "4:15"
+      },
+      {
+        "artist": "HEY. NOTHING",
+        "start": "2:45",
+        "end": "3:30"
+      },
+      {
+        "artist": "JULIE",
+        "start": "2:30",
+        "end": "3:30"
+      },
+      {
+        "artist": "EXTRAGRAMS PRESENTS",
+        "start": "2:30",
+        "end": "3:00"
+      },
+      {
+        "artist": "ANDERSON EAST",
+        "start": "2:15",
+        "end": "3:15"
+      },
+      {
+        "artist": "FLOWEROVLOVE",
+        "start": "1:45",
+        "end": "2:30"
+      },
+      {
+        "artist": "THE POINT.",
+        "start": "1:30",
+        "end": "2:15"
+      },
+      {
+        "artist": "CHEZILE",
+        "start": "1:30",
+        "end": "2:15"
+      },
+      {
+        "artist": "THE HUSTON-",
+        "start": "1:30",
+        "end": "2:15"
+      },
+      {
+        "artist": "ALLY SALORT",
+        "start": "1:30",
+        "end": "2:15"
+      },
+      {
+        "artist": "CASE OATS",
+        "start": "1:00",
+        "end": "1:45"
+      },
+      {
+        "artist": "HANS WILLIAMS",
+        "start": "12:45",
+        "end": "1:30"
+      },
+      {
+        "artist": "ALEX AMEN",
+        "start": "12:15",
+        "end": "12:45"
+      }
+    ]
+  }
+}

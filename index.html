@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Choose Your Artists</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="stage">
+      <div class="phone">
+        <div class="phone__notch"></div>
+        <section class="view is-active" id="selectionView">
+          <header class="title">Choose your Artists</header>
+
+          <section class="weekend-buttons">
+            <button class="weekend-button is-selected" data-weekend="w1">Weekend 1</button>
+            <button class="weekend-button" data-weekend="w2">Weekend 2</button>
+          </section>
+
+          <section class="day-buttons">
+            <button class="day-button is-selected" data-day="fri">Fri</button>
+            <button class="day-button" data-day="sat">Sat</button>
+            <button class="day-button" data-day="sun">Sun</button>
+          </section>
+
+          <section class="scroll-area">
+            <ul class="artist-list" id="artistList"></ul>
+          </section>
+
+          <section class="selection-panel">
+            <button class="submit-button" id="submitSelection">See Schedule</button>
+            <div class="selection-output" id="selectionOutput">0 selected</div>
+          </section>
+        </section>
+
+        <section class="view" id="scheduleView">
+          <header class="schedule-header">
+            <button class="back-button" id="backToSelection">Back</button>
+            <div class="schedule-title" id="scheduleTitle">Schedule</div>
+          </header>
+
+          <section class="schedule-key">
+            <div class="key-item"><span class="swatch swatch-britney"></span>Britney</div>
+            <div class="key-item"><span class="swatch swatch-yadira"></span>Yadira</div>
+            <div class="key-item"><span class="swatch swatch-imelda"></span>Imelda</div>
+          </section>
+
+          <section class="timeline">
+            <div class="timeline__grid" id="timelineGrid"></div>
+            <div class="timeline__events" id="timelineEvents"></div>
+          </section>
+        </section>
+      </div>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
